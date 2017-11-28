@@ -13,7 +13,7 @@ med text i flera rader
 
 ***
 > citerat i Markdown
-> Citat rad 2
+> ignorerar radbyten.
 Man behöver tydligen inte upprepa > för att fortsätta ett citat.
 Citatet avslutas med en blankrad.
 
