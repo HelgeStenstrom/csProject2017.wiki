@@ -2,6 +2,9 @@ Welcome to the csProject2017 wiki!
 
 [[Projektförslag: Vinbank]]
 
+experiment med intra-wiki-länk
+
+[Projektförslag: Vinbank](Projektförslag%3a-Vinbank)
 # Rubrik 1 markdown
 
 * Punktlista
